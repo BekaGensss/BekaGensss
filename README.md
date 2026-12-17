@@ -159,6 +159,8 @@ const bara = {
 <br />
 
 <div align="center">
+  <img src="https://raw.githubusercontent.com/BekaGensss/BekaGensss/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Graph" />
+  <br /><br />
   <img src="https://raw.githubusercontent.com/BekaGensss/BekaGensss/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
 </div>
 
@@ -186,7 +188,7 @@ Punya ide produk yang ingin diwujudkan, tantangan teknis yang seru untuk dibedah
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=14&duration=3500&pause=2000&color=64748B&center=true&vCenter=true&width=720&lines=%22Teknologi+hanyalah+alat%3B+kejelasan+logika+dan+ketepatan+solusi+adalah+kuncinya.%22" alt="Closing Quote" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=13&duration=3500&pause=2000&color=64748B&center=true&vCenter=true&width=860&lines=%22Teknologi+hanyalah+alat%3B+kejelasan+logika+dan+ketepatan+solusi+adalah+kuncinya.%22" alt="Closing Quote" />
   </a>
 </div>
 
