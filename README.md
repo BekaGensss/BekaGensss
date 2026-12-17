@@ -158,6 +158,12 @@ const bara = {
 
 <br />
 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/BekaGensss/BekaGensss/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
+</div>
+
+<br />
+
 ## Terhubung & Kolaborasi
 
 Punya ide produk yang ingin diwujudkan, tantangan teknis yang seru untuk dibedah, atau peluang kolaborasi? Pintu diskusi selalu terbuka—silakan sapa saya lewat kanal di bawah ini:
