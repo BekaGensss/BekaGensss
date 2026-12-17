@@ -159,7 +159,7 @@ const bara = {
 <br />
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/BekaGensss/BekaGensss/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Graph" />
+  <img src="https://raw.githubusercontent.com/BekaGensss/BekaGensss/main/profile-3d-contrib/profile-night-rainbow.svg?v=2" width="100%" alt="3D Contribution Graph" />
   <br /><br />
   <img src="https://raw.githubusercontent.com/BekaGensss/BekaGensss/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
 </div>
