@@ -1,78 +1,130 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/BekaGensss/BekaGensss/main/assets/Chill%20Mario,%20Pixel%20Jeff.gif" width="100%" style="max-width: 800px; border-radius: 12px;" alt="Developer banner"/>
-  <br/>
-  <br/>
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Outfit&weight=700&size=35&pause=1000&color=A97CF8&center=true&vCenter=true&width=700&lines=Halo,+Saya+Bara+Kusuma!+👋;Multi-Language+Fullstack+Developer;Building+Scalable+Digital+Solutions;" alt="Typing SVG" /></a>
+  <img src="https://raw.githubusercontent.com/BekaGensss/BekaGensss/main/assets/Chill%20Mario,%20Pixel%20Jeff.gif" width="800" alt="BekaGensss Pixel Art Banner" />
+
+  <br /><br />
+
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=28&pause=1400&color=2DD4BF&center=true&vCenter=true&width=720&lines=Bara+Kusuma+%E2%80%94+Fullstack+Developer;Web+%26+Mobile+Systems+Engineer;Clean+Logic.+Sharp+Execution." alt="Typing SVG" />
+  </a>
+
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=BekaGensss&style=for-the-badge&color=2DD4BF&labelColor=0B0F14&label=VIEWS" alt="Profile Views" />
+    <img src="https://img.shields.io/badge/ROLE-FULLSTACK_DEV-0B0F14?style=for-the-badge&logo=terminal&logoColor=2DD4BF&labelColor=1E293B" alt="Role" />
+    <img src="https://img.shields.io/badge/STATUS-OPEN_TO_COLLAB-0B0F14?style=for-the-badge&logo=lightning&logoColor=FBBF24&labelColor=1E293B" alt="Status" />
+  </p>
 </div>
 
-<div align="center">
-  <p><i>"Teknologi hanyalah alat, logika dan solusi adalah kuncinya."</i></p>
+<br />
+
+<div align="left">
+  <img src="https://img.shields.io/badge/01-TENTANG_SAYA-0B0F14?style=for-the-badge&logo=devdotto&logoColor=2DD4BF&labelColor=1E293B" alt="Tentang Saya" />
 </div>
 
----
+<br />
 
-### 💻 Core Philosophy
+Halo, saya **Bara Kusuma** (`BekaGensss`). Saya membangun aplikasi web dan mobile dari nol hingga siap produksi—menjembatani antarmuka yang terasa ringan di sisi pengguna dengan arsitektur *backend* yang rapi dan tahan lama.
 
-Sebagai developer, saya tidak membatasi diri pada satu stack tertentu. Fokus utama saya adalah membangun aplikasi yang stabil, aman, dan berperforma tinggi dengan memilih alat yang paling tepat untuk setiap masalah. Saya sangat menghargai struktur kode yang bersih serta arsitektur yang mudah dikembangkan di masa depan.
+Saya tidak terpaku pada satu bahasa atau *framework*. Bagi saya, teknologi hanyalah alat; bagian terpentingnya adalah memahami akar masalah, menjaga struktur kode tetap bersih, dan memastikan sistem mudah dirawat oleh siapa pun yang membacanya nanti.
 
-- **Stack Focus:** High-performance Fullstack Development (Web & Mobile).
-- **Engineering Values:** Clean Code, Security, & Scalability.
-- **Design Intent:** Minimalism, Performance-Driven, & User-Centric.
-
----
-
-### 🛠️ Senjata Tempur (Tech Stack)
-
-<table align="center" style="border: none; background: none;">
+<table>
   <tr>
-    <td align="center" width="50%" valign="top">
-      <strong>✨ Frontend Ecosystem</strong><br/><br/>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" /><br/>
-      <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+    <td width="50%" valign="top">
+      <strong>Fokus & Pendekatan</strong><br /><br />
+      &bull; <b>Fullstack Web & Mobile:</b> Merancang alur data end-to-end dengan performa tinggi.<br />
+      &bull; <b>Clean Architecture:</b> Kode yang terstruktur, modular, dan minim utang teknis.<br />
+      &bull; <b>Problem Solving:</b> Berpikir jernih sebelum menulis baris kode pertama.
     </td>
-    <td align="center" width="50%" valign="top">
-      <strong>⚙️ Backend & Mobile</strong><br/><br/>
-      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white" />
-      <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
+    <td width="50%" valign="top">
+      <strong>Di Luar Layar & Eksplorasi</strong><br /><br />
+      &bull; <b>Sedang Mendalami:</b> Optimasi performa web, keamanan API, dan otomasi alur kerja.<br />
+      &bull; <b>Prinsip Kerja:</b> <i>Make it work, make it right, make it fast.</i><br />
+      &bull; <b>Fun Fact:</b> Bug paling rumit biasanya ketemu solusinya justru saat berhenti menatap layar sejenak.
     </td>
   </tr>
 </table>
 
----
+<br />
 
-### 📈 GitHub Contribution Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=BekaGensss&theme=tokyonight&bg_color=0D1117&color=A97CF8&line=A97CF8&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Aktivitas GitHub Bara" />
+<div align="left">
+  <img src="https://img.shields.io/badge/02-TECH_STACK-0B0F14?style=for-the-badge&logo=stackblitz&logoColor=FBBF24&labelColor=1E293B" alt="Tech Stack" />
 </div>
 
-<br/>
+<br />
 
-<div align="center">
-  <img src="https://github-profile-trophies.vercel.app/?username=BekaGensss&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="Trophies" />
+<table align="center">
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <strong>Frontend</strong><br /><br />
+      <img src="https://img.shields.io/badge/Next.js-0B0F14?style=for-the-badge&logo=nextdotjs&logoColor=2DD4BF" alt="Next.js" />
+      <img src="https://img.shields.io/badge/React-0B0F14?style=for-the-badge&logo=react&logoColor=2DD4BF" alt="React" />
+      <img src="https://img.shields.io/badge/TypeScript-0B0F14?style=for-the-badge&logo=typescript&logoColor=2DD4BF" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/JavaScript-0B0F14?style=for-the-badge&logo=javascript&logoColor=FBBF24" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-0B0F14?style=for-the-badge&logo=tailwindcss&logoColor=2DD4BF" alt="Tailwind CSS" />
+    </td>
+    <td align="center" width="33%" valign="top">
+      <strong>Backend & Data</strong><br /><br />
+      <img src="https://img.shields.io/badge/Laravel-0B0F14?style=for-the-badge&logo=laravel&logoColor=FBBF24" alt="Laravel" />
+      <img src="https://img.shields.io/badge/PHP-0B0F14?style=for-the-badge&logo=php&logoColor=2DD4BF" alt="PHP" />
+      <img src="https://img.shields.io/badge/Node.js-0B0F14?style=for-the-badge&logo=nodedotjs&logoColor=2DD4BF" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Python-0B0F14?style=for-the-badge&logo=python&logoColor=FBBF24" alt="Python" />
+      <img src="https://img.shields.io/badge/MySQL-0B0F14?style=for-the-badge&logo=mysql&logoColor=2DD4BF" alt="MySQL" />
+    </td>
+    <td align="center" width="33%" valign="top">
+      <strong>Mobile & Workflow</strong><br /><br />
+      <img src="https://img.shields.io/badge/Capacitor-0B0F14?style=for-the-badge&logo=capacitor&logoColor=2DD4BF" alt="Capacitor" />
+      <img src="https://img.shields.io/badge/Git-0B0F14?style=for-the-badge&logo=git&logoColor=FBBF24" alt="Git" />
+      <img src="https://img.shields.io/badge/VS_Code-0B0F14?style=for-the-badge&logo=visualstudiocode&logoColor=2DD4BF" alt="VS Code" />
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<div align="left">
+  <img src="https://img.shields.io/badge/03-GITHUB_ANALYTICS-0B0F14?style=for-the-badge&logo=github&logoColor=2DD4BF&labelColor=1E293B" alt="GitHub Analytics" />
 </div>
 
----
-
-### 📫 Let's Connect!
+<br />
 
 <div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=BekaGensss&show_icons=true&bg_color=0B0F14&title_color=2DD4BF&icon_color=FBBF24&text_color=CBD5E1&border_color=1E293B&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BekaGensss&layout=compact&bg_color=0B0F14&title_color=2DD4BF&text_color=CBD5E1&border_color=1E293B" alt="Top Languages" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=BekaGensss&bg_color=0B0F14&color=94A3B8&line=2DD4BF&point=FBBF24&area=true&area_color=2DD4BF&hide_border=true" width="100%" alt="GitHub Activity Graph" />
+</div>
+
+<br />
+
+<div align="left">
+  <img src="https://img.shields.io/badge/04-TERHUBUNG_%26_KOLABORASI-0B0F14?style=for-the-badge&logo=gmail&logoColor=FBBF24&labelColor=1E293B" alt="Terhubung" />
+</div>
+
+<br />
+
+Punya ide proyek yang menantang, butuh rekan diskusi teknis, atau sekadar ingin menyapa? Jangan ragu untuk terhubung lewat kanal di bawah ini:
+
+<br />
+
+<div align="center">
+  <a href="https://github.com/BekaGensss" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-0B0F14?style=for-the-badge&logo=github&logoColor=2DD4BF" alt="GitHub" />
+  </a>
   <a href="https://id.linkedin.com/in/bara-kusuma-707067294" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-0B0F14?style=for-the-badge&logo=linkedin&logoColor=2DD4BF" alt="LinkedIn" />
   </a>
   <a href="mailto:stenkrama@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Gmail-0B0F14?style=for-the-badge&logo=gmail&logoColor=FBBF24" alt="Gmail" />
   </a>
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=BekaGensss&color=A97CF8&style=flat-square&label=Profile+Views" alt="Visitor Counter" />
+  <sub><i>"Teknologi hanyalah alat; kejelasan logika dan ketepatan solusi adalah kuncinya."</i></sub>
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F14,50:115E59,100:2DD4BF&height=90&section=footer" width="100%" alt="Footer Wave" />
